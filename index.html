@@ -1,0 +1,313 @@
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Лабораторная работа №1</title>
+    <style>
+        
+        /* Стили для Задания 2.1 (ФОТО) */
+        .photo {
+            float: right; /* Размещает элемент справа */
+            margin-left: 15px; /* Отступ слева от фотографии (от текста) */
+            max-width: 150px; /* Максимальная ширина фото */
+            height: auto;
+            border: 1px solid #ccc; /* Необязательная рамка */
+        }
+        
+        table, th, td {
+            border: 1px solid black;
+            border-collapse: collapse;
+            padding: 8px;
+        }
+
+        /* Общие стили для таблиц*/
+        table.table-task 
+        {
+            border-collapse: collapse;
+            margin: 20px auto;
+            width: 100%;
+            max-width: 600px;
+        }
+
+            /* Общие стили для ячеек*/
+        table.table-task td {
+            border: 2px solid #2c3e50;
+            min-width: 40px;
+            text-align: center;
+            box-sizing: border-box;
+            padding: 0;
+        }
+
+        table.table-task.table1 td {
+            height: 40px; 
+        }
+        
+        table.table-task.table2 td {
+            height: 80px;
+        }
+
+        
+        
+        .table2 td[style*="aqua"] {
+            background-color: #00FFFF !important;
+        }
+
+        .table2 td[style*="lightgold"] {
+            background-color: #FFFACD !important;
+        }
+
+        .table2 td[style*="red"] {
+            background-color: #C0392B !important;
+        }
+
+        .table2 td[style*="blue"] {
+            background-color: #3498DB !important;
+        }
+
+        .table2 td[style*="green"] {
+            background-color: #2ECC71 !important;
+        }
+
+        .table2 td[style*="yellow"] {
+            background-color: #F1C40F !important;
+        }
+
+        .table-caption {
+            text-align: center;
+            font-weight: bold;
+            margin-top: 10px;
+            color: #333;
+        }
+
+       
+        table.form-layout,
+        table.form-layout td {
+            border: none;
+            padding: 2px 5px;
+        }
+
+      
+        .input-text-short {
+            width: 150px;
+        }
+        .input-text-long {
+            width: 300px;
+        }
+    </style>
+</head>
+
+<body>
+    <script>
+        alert('Здарова!');
+    </script>
+    
+    <h2>Задание 2.1. Личная информация</h2>
+    
+     <div style="overflow: auto;"> 
+        <img class="photo" src="me.webp" alt="Моя фотография"> 
+    
+    <h3>Марков Константин Иосифович</h3>
+    <h3>Студент ФИТиМ НВГУ</h3>
+    <h3>Почта: nvsu@nvsu.ru</h3>
+    <a href="https://nvsu.ru">Сайт университета</a>
+    <h3>Мой вуз: В 2005 году институт был переименован в Нижневартовский государственный гуманитарный университет, а в 2013 году в Нижневартовский государственный университет.</h3>
+    <h3>Моя группа: 3301</h3>
+    <h3>Моя будущяя профессия: человек</h3>
+    <h3>Мои увлечения или хобби: Да</h3>
+    <h3>Любая другая информация: Данные отсутствуют</h3>
+
+    <hr>
+
+    <h2>Задание 2.2. Создайте следующие таблицы</h2>
+
+    <h3>Таблица А (Таблица 1)</h3>
+    <table class="table-task table1">
+        <tr>
+            <td colspan="5"></td>
+        </tr>
+        <tr>
+            <td rowspan="3"></td>
+            <td></td>
+            <td rowspan="3"></td>
+            <td></td>
+            <td></td>
+        </tr>
+        <tr>
+            <td rowspan="3"></td>
+            <td rowspan="3"></td>
+            <td></td>
+        </tr>
+        <tr>
+            <td></td>
+        </tr>
+        <tr>
+            <td></td>
+            <td></td>
+            <td></td>
+        </tr>
+    </table>
+    <div class="table-caption">Таблица 1</div>
+
+    <br>
+
+    <h3>Таблица Б (Таблица 2)</h3>
+    <table class="table-task table2">
+        <tr>
+            <td colspan="8" style="background-color: aqua;"></td>
+        </tr>
+        <tr>
+            <td rowspan="6" style="background-color: lightgold;"></td>
+            <td colspan="6" style="background-color: aqua;"></td>
+            <td rowspan="6" style="background-color: lightgold;"></td>
+        </tr>
+        <tr>
+            <td rowspan="4" style="background-color: lightgold;"></td>
+            <td colspan="4" style="background-color: aqua;"></td>
+            <td rowspan="4" style="background-color: lightgold;"></td>
+        </tr>
+        <tr>
+            <td rowspan="2" style="background-color: lightgold;"></td>
+            <td style="background-color: red;"></td>
+            <td style="background-color: blue;"></td>
+            <td rowspan="2" style="background-color: lightgold;"></td>
+        </tr>
+        <tr>
+            <td style="background-color: green;"></td>
+            <td style="background-color: yellow;"></td>
+        </tr>
+        <tr>
+            <td colspan="4" style="background-color: aqua;"></td>
+        </tr>
+        <tr>
+            <td colspan="6" style="background-color: aqua;"></td>
+        </tr>
+        <tr>
+            <td colspan="8" style="background-color: aqua;"></td>
+        </tr>
+    </table>
+    <div class="table-caption">Таблица 2</div>
+
+    <hr>
+
+    <h2>Задание 2.3. Создайте формы следующего вида</h2>
+
+    <h3>ЗАО Птицефабрика №1</h3>
+    <form action="/submit-chickens" method="post">
+        <table class="form-layout">
+            <tr>
+                <td align="right">Фамилия</td>
+                <td><input type="text" class="input-text-short" name="familia" required></td>
+            </tr>
+            <tr>
+                <td align="right">Инициалы</td>
+                <td><input type="text" class="input-text-short" name="initsialy" required></td>
+            </tr>
+            <tr>
+                <td align="right">Пароль</td>
+                <td><input type="password" class="input-text-long" name="password" required></td>
+            </tr>
+            <tr>
+                <td align="right">Адрес получателя</td>
+                <td><input type="text" class="input-text-long" name="address" required></td>
+            </tr>
+            <tr>
+                <td align="right">Количество</td>
+                <td><input type="number" class="input-text-short" name="quantity" required min="1"></td>
+            </tr>
+            <tr>
+                <td align="right">Тип</td>
+                <td>
+                    <select name="type1" style="width: 48%; margin-right: 2%;">
+                        <option value="Куриные">Куриные</option>
+                        <option value="Гусиные">Гусиные</option>
+                        <option value="Утиные">Утиные</option>
+                    </select>
+                    <select name="type2" style="width: 48%;">
+                        <option value="Отборные">Отборные</option>
+                        <option value="Не отборные">Не отборные</option>
+                        <option value="Полу-отборные">Полу-отборные</option>
+                    </select>
+                </td>
+            </tr>
+            <tr>
+                <td align="right">Доставка</td>
+                <td>
+                    <label>Почтой <input type="radio" name="delivery" value="mail"></label>
+                    <label>Электронно <input type="radio" name="delivery" value="electronic"></label>
+                    <label>Курьером <input type="radio" name="delivery" value="courier"></label>
+                </td>
+            </tr>
+            <tr>
+                <td align="right">Требуется накладная</td>
+                <td><input type="checkbox" name="invoice"></td>
+            </tr>
+            <tr>
+                <td align="right">Дополнительная информация</td>
+                <td><textarea name="info" cols="50" rows="3"></textarea></td>
+            </tr>
+            <tr>
+                <td></td>
+                <td>
+                    <input type="button" value="Заказать">
+                    <input type="button" value="Отменить">
+                </td>
+            </tr>
+        </table>
+    </form>
+
+    <br>
+
+    <div style="border: 1px solid black; padding: 20px;">
+        <h3 style="margin-top: 0;">Форма регистрации сайта</h3>
+        <form action="/register-site" method="post">
+            <table class="form-layout">
+                <tr>
+                    <td align="right">Логин:</td>
+                    <td><input type="text" class="input-text-long" name="login" required></td>
+                </tr>
+                <tr>
+                    <td align="right">Пароль:</td>
+                    <td><input type="password" class="input-text-long" name="password" required></td>
+                </tr>
+                <tr>
+                    <td align="right">URL-адрес сайта:</td>
+                    <td><input type="url" class="input-text-long" name="url" value="http://" required></td>
+                </tr>
+                <tr>
+                    <td align="right">Название сайта:</td>
+                    <td><input type="text" class="input-text-long" name="title"></td>
+                </tr>
+                <tr>
+                    <td align="right">Описание сайта:</td>
+                    <td><textarea name="description" cols="60" rows="5"></textarea></td>
+                </tr>
+                <tr>
+                    <td align="right">Тема сайта:</td>
+                    <td>
+                        <select name="theme" style="width: 100%;">
+                            <option value="Тема не выбрана">Тема не выбрана</option>
+                            <option value="Светлая">Светлая</option>
+                            <option value="Темная">Темная</option>
+                        </select>
+                    </td>
+                </tr>
+                <tr>
+                    <td align="right">Баннер 88x31:</td>
+                    <td><input type="file" name="banner"></td>
+                </tr>
+                <tr>
+                    <td colspan="2" align="left">
+                        <input type="reset" value="ОЧИСТИТЬ">
+                        <input type="submit" value="ОТПРАВИТЬ">
+                    </td>
+                </tr>
+            </table>
+        </form>
+    </div>
+
+    <hr>
+
+   
+    </body>
+
+</html>
